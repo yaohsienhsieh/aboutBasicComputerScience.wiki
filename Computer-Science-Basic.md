@@ -11,6 +11,10 @@
 
 \x01
 
+處理資料時會用到肉眼看不見系列分格符號，例如使用Hive處理資料時，雖然看不見，但是可以利用這些符號去切欄位。
+
+寫程式宣告-*- coding: utf-8 -*-會無法使用/u0001(要處理中文字所以要用utf-8)，可以改用\x01
+
 # 設定PATH
 `export PATH=/Library/Java/JavaVirtualMachines/jdk1.8.0_05.jdk/Contents/Home/bin:$PATH `
 設定PATH，PATH是告訴OS要到哪裡找到java, javac
