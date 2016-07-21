@@ -5,6 +5,12 @@
 
 [Naming convention (programming)](https://en.wikipedia.org/wiki/Naming_convention_(programming))
 
+### 肉眼看不見的分隔符號
+
+/u0001
+
+\x01
+
 # 設定PATH
 `export PATH=/Library/Java/JavaVirtualMachines/jdk1.8.0_05.jdk/Contents/Home/bin:$PATH `
 設定PATH，PATH是告訴OS要到哪裡找到java, javac
