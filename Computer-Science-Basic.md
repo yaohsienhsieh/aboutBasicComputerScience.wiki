@@ -5,6 +5,14 @@
 
 [Naming convention (programming)](https://en.wikipedia.org/wiki/Naming_convention_(programming))
 
+# 資料
+
+[MetaData](https://zh.wikipedia.org/wiki/元数据)
+
+1.描述資料的資料（data about data），主要是描述資料屬性（property）的資訊，用來支持如指示儲存位置、歷史資料、資源尋找、文件記錄等功能。
+
+2.Log是其中一種MetaData
+
 ### 肉眼看不見的分隔符號
 
 /u0001
