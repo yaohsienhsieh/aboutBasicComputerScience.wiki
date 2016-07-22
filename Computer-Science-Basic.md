@@ -13,6 +13,8 @@
 
 2.Log是其中一種MetaData
 
+[MySQL 欄位格式 CHAR 與 VARCHAR 的差異](https://blog.longwin.com.tw/2011/12/mysql-char-varchar-diff-2011/)
+
 ### 肉眼看不見的分隔符號
 
 /u0001
