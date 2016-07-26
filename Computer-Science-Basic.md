@@ -5,7 +5,9 @@
 
 [Naming convention (programming)](https://en.wikipedia.org/wiki/Naming_convention_(programming))
 
-# 資料
+## 處理資料
+
+### MetaData
 
 [MetaData](https://zh.wikipedia.org/wiki/元数据)
 
@@ -14,6 +16,9 @@
 2.Log是其中一種MetaData
 
 [MySQL 欄位格式 CHAR 與 VARCHAR 的差異](https://blog.longwin.com.tw/2011/12/mysql-char-varchar-diff-2011/)
+
+### Digital Computer Programming
+[ digital computer programming](https://en.wikipedia.org/wiki/Bitwise_operation)
 
 ### 肉眼看不見的分隔符號
 
