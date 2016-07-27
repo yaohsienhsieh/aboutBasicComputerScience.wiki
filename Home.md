@@ -1,1 +1,1 @@
-Welcome to the aboutBasicComputerScience wiki!
+[如何選擇程式語言？(中文版)](http://blog.darkthread.net/post-2015-01-11-startcoding.aspx)
