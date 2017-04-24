@@ -40,3 +40,8 @@
 # touch用法
 touch檔案後再打開
 範例：`touch ~/.bash_profile; open ~/.bash_profile `直接touch檔案之後，再打開，設定完之後如果沒有要重開機直接source ~/.bash_profile
+
+# edsa什麼鬼的用法
+ssh root@ip位置
+無法進入的話，vim /user/aaa/bbb/ccc錯誤位置
+vim開啟後gg指令表示移到最上層，/ip，找到ip位置，dd刪除整個ip位置資料
